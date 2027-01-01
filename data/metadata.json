@@ -5,10 +5,10 @@
   "timelineStart": "2009-10-30",
   "startDate": "2010-06-02",
   "latestTradingDate": "2026-12-31",
-  "generatedAt": "2027-01-01T00:19:00+08:00",
+  "generatedAt": "2027-01-02T00:36:00+08:00",
   "lastUpdate": {
     "status": "success",
-    "runAt": "2027-01-01T00:19:00+08:00",
+    "runAt": "2027-01-02T00:36:00+08:00",
     "message": "新增 46 条，修订 0 条"
   },
   "coverageNote": "补充源（eastmoney）本次不可达，2009-10-30 → 2010-06-01 区间未补齐：创业板指数(399006) 日线 请求失败（已重试 6 次）：fetch failed / other side closed",
